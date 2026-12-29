@@ -63,7 +63,32 @@ A Python-based desktop assistant designed to explore voice interaction, automati
 - Exploring AI and automation
 - Improving problem-solving abilities
 
+## 🌐 Connect With Me
 
+<p>
+<a href="https://github.com/VENOM209">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/jetesh-palit-b32495434">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://leetcode.com/u/jetesh123/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://codeforces.com/profile/Rick5831S">
+<img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
+</a>
+<a href="https://www.hackerrank.com/profile/jeteshpalit2008">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+</p>
+
+## 📫 Contact Me
+
+- LinkedIn: YOUR_LINKEDIN_URL
+- GitHub: https://github.com/VENOM209
+
+---
 
 ---
 
