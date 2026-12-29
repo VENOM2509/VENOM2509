@@ -31,10 +31,15 @@ I enjoy experimenting with code, developing applications, and turning creative i
 ## ⚙️ Tech Stack
 
 **Languages**
+1  Python 
+2   C++,C
+3   HTML
+4   Doing css
 
 <p>   <img src="[https://skillicons.dev/icons?i=python,c,cpp,html](https://skillicons.dev/icons?i=python,c,cpp,html)"/> </p>
 
 **Development Tools**
+
 
 <p>   <img src="[https://skillicons.dev/icons?i=vscode,git,github,windows](https://skillicons.dev/icons?i=vscode,git,github,windows)"/> </p>
 
