@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" width="100%" alt="VENOM2509 Developer Banner">
+  <img src="./Neon%20Blue%20Developer%20Cyberpunk%20Banner.png" width="100%" alt="VENOM2509 Developer Banner"/>
 </p>
 
 <h1 align="center">JETESH PALIT</h1>
