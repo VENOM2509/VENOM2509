@@ -16,7 +16,7 @@ Engineering Student | Software Developer | AI Enthusiast
 
 ---
 
-## `$ whoami`
+## ABOUT ME 
 
 I'm an engineering student interested in software development, artificial intelligence, automation, and building practical technology solutions.
 
