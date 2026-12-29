@@ -88,12 +88,7 @@ A Python-based desktop assistant designed to explore voice interaction, automati
 </a>
 </p>
 
-## 📫 Contact Me
 
-- LinkedIn: YOUR_LINKEDIN_URL
-- GitHub: https://github.com/VENOM209
-
----
 
 ---
 
