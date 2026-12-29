@@ -1,10 +1,18 @@
-&#x20;\<p align="center">   \<img src="profile-banner.png" width="100%" alt="VENOM209 Developer Banner"/> \</p>
+<p align="center">
+  <img src="profile-banner.png" width="100%" alt="VENOM2509 Developer Banner">
+</p>
 
-\<h1 align="center">JETESH PALIT\</h1>
+<h1 align="center">JETESH PALIT</h1>
 
-\<h3 align="center">Engineering Student | Software Developer | AI Enthusiast\</h3>
+<h3 align="center">
+Engineering Student | Software Developer | AI Enthusiast
+</h3>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C-Programming-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-Programming-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/C++-Developer-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-Developer-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/AI-Explorer-00BFFF?style=for-the-badge](https://img.shields.io/badge/AI-Explorer-00BFFF?style=for-the-badge)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/C-Programming-A8B9CC?style=for-the-badge&logo=c&logoColor=black">
+  <img src="https://img.shields.io/badge/C++-Developer-00599C?style=for-the-badge&logo=cplusplus&logoColor=white">
+</p>
 
 ---
 
@@ -24,11 +32,11 @@ I enjoy experimenting with code, developing applications, and turning creative i
 
 **Languages**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,c,cpp,html](https://skillicons.dev/icons?i=python,c,cpp,html)"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=python,c,cpp,html](https://skillicons.dev/icons?i=python,c,cpp,html)"/> </p>
 
 **Development Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=vscode,git,github,windows](https://skillicons.dev/icons?i=vscode,git,github,windows)"/> \</p>
+<p>   <img src="[https://skillicons.dev/icons?i=vscode,git,github,windows](https://skillicons.dev/icons?i=vscode,git,github,windows)"/> </p>
 
 ## 🚀 Featured Project
 
@@ -59,6 +67,6 @@ A Python-based desktop assistant designed to explore voice interaction, automati
 
 ---
 
-\<p align="center">   \<i>"Building ideas into reality, one line of code at a time."\</i> \</p>
+<p align="center">   <i>"Building ideas into reality, one line of code at a time."</i> </p>
 
-\<p align="center">   \<b>Thanks for visiting my profile! 🚀\</b> \</p>
+<p align="center">   <b>Thanks for visiting my profile! 🚀</b> </p>
